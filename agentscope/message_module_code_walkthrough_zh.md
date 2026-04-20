@@ -1,8 +1,9 @@
 # AgentScope `message` 目录源码展开说明
 
 本文只说明目录
-`/agentscope/src/agentscope/message`。
+`/Users/kunyu/ai/agentscope/src/agentscope/message`。
 
+目标不是口播，也不是视频脚本，而是把这个目录本身讲清楚。写法上采用
 “贴一小段代码，再解释这一小段”的方式展开。
 
 说明：
